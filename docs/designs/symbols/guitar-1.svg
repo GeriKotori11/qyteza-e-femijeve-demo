@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 136" style="--course:oklch(0.5013 0.1025 342.92);--course-ground:oklch(0.9005 0.1018 88.38);background:var(--course-ground)">
+<desc>On hover: guitar: scale(1.05) from 50px 112px; strings-on-wood: scaleX(1.18) from 50px 50px; strings-over-hole: scaleX(1.18) from 50px 50px</desc>
+<g id="figure" transform="translate(12 53.5) scale(.7333)">
+
+<g id="guitar">
+<g id="pegs"><rect x="34.5" y="-57" width="31" height="5" rx="2.5" fill="var(--course)"/><rect x="34.5" y="-49" width="31" height="5" rx="2.5" fill="var(--course)"/><rect x="34.5" y="-41" width="31" height="5" rx="2.5" fill="var(--course)"/></g>
+<g id="neck"><path d="M39.42 -58.63A3 3 0 0 1 42.40 -62.00L57.60 -62.00A3 3 0 0 1 60.58 -58.63L57.66 -35.31A1.5 1.5 0 0 1 56.18 -34.00L43.82 -34.00A1.5 1.5 0 0 1 42.34 -35.31Z" fill="var(--course)"/><rect x="42.5" y="-38" width="15" height="50" rx="1" fill="var(--course)"/></g>
+<g id="body"><path d="M50 2C69 2 78.5 11 78.5 25C78.5 37 71.5 41.5 71.5 50.5C71.5 61.5 88 64 88 83C88 102 72 112.5 50 112.5C28 112.5 12 102 12 83C12 64 28.5 61.5 28.5 50.5C28.5 41.5 21.5 37 21.5 25C21.5 11 31 2 50 2Z" fill="var(--course)"/></g><clipPath id="hole-1"><circle cx="50" cy="55" r="12.5"/></clipPath>
+<g id="strings-on-wood"><g><path d="M45.8 -35V89" stroke="var(--course-ground)" stroke-width="1.3" stroke-linecap="round"/><path d="M50 -35V89" stroke="var(--course-ground)" stroke-width="1.3" stroke-linecap="round"/><path d="M54.2 -35V89" stroke="var(--course-ground)" stroke-width="1.3" stroke-linecap="round"/></g></g><circle cx="50" cy="55" r="12.5" fill="var(--course-ground)"/><g clip-path="url(#hole-1)">
+<g id="strings-over-hole"><g><path d="M45.8 -35V89" stroke="var(--course)" stroke-width="1.3" stroke-linecap="round"/><path d="M50 -35V89" stroke="var(--course)" stroke-width="1.3" stroke-linecap="round"/><path d="M54.2 -35V89" stroke="var(--course)" stroke-width="1.3" stroke-linecap="round"/></g></g></g>
+<g id="bridge"><rect x="32" y="87" width="36" height="6.5" rx="3.25" fill="var(--course-ground)"/></g></g>
+</g>
+</svg>

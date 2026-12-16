@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" style="--course:oklch(0.5921 0.1392 262.31);--course-ground:oklch(0.9301 0.0265 257.03);background:var(--course-ground)">
+<desc>On hover: set-square: translateX(-5px); side-tick-1: scaleX(1.2), delay 0ms from 88px 50px; side-tick-2: scaleX(1.2), delay 25ms from 88px 50px; side-tick-3: scaleX(1.2), delay 50ms from 88px 50px; side-tick-4: scaleX(1.2), delay 75ms from 88px 50px</desc>
+<g id="tile" transform="translate(16 15.33) scale(.68)">
+
+<g id="set-square"><g><path fill-rule="evenodd" d="M21.34 100.00A5 5 0 0 1 17.18 92.23L80.67 -3.01A4 4 0 0 1 88.00 -0.79L88.00 96.00A4 4 0 0 1 84.00 100.00ZM45.36 80.00A3 3 0 0 1 42.86 75.34L57.50 53.38A3 3 0 0 1 63.00 55.04L63.00 77.00A3 3 0 0 1 60.00 80.00Z" fill="var(--course)"/><clipPath id="sq-1"><path d="M21.34 100.00A5 5 0 0 1 17.18 92.23L80.67 -3.01A4 4 0 0 1 88.00 -0.79L88.00 96.00A4 4 0 0 1 84.00 100.00Z"/></clipPath><g clip-path="url(#sq-1)">
+<g id="side-tick-1"><path d="M89 81.95H77.05a3.05 3.05 0 0 0 0 6.1H89Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-2"><path d="M89 63.55H77.05a3.05 3.05 0 0 0 0 6.1H89Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-3"><path d="M89 45.15H77.05a3.05 3.05 0 0 0 0 6.1H89Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-4"><path d="M89 26.75H77.05a3.05 3.05 0 0 0 0 6.1H89Z" fill="var(--course-ground)"/></g></g></g></g>
+</g>
+</svg>

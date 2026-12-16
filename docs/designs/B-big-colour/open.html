@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qyteza e Fëmijëve, Korçë</title>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wdth,wght@75..100,400..700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="world.css">
+<style>
+/* One poster: every size is a share of the width (1440 = 100vw), so it scales as a single piece.
+   Anybody's width axis fits each name to the same 1132-unit measure; the ink of every name stands on the floor of its field.
+   --s size, --w width axis, --x ink inset, --y baseline correction: measured once, then constant. */
+:root{--u:calc(100vw / 1440)}
+body{min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;background:var(--ink);color:var(--paper)}
+.big{position:absolute;font-size:calc(var(--s)*var(--u));font-stretch:var(--w);line-height:1;left:calc((var(--c,40) - var(--x))*var(--u));bottom:calc(var(--y)*var(--u))}
+header{flex:none;height:calc(124*var(--u));position:relative}
+#t1{--s:81.7;--w:132.9%;--x:2;--y:0;word-spacing:.06em}
+#t2{--s:88;--w:59.5%;--x:1;--c:1210;--y:-4.5}
+.demo{position:absolute;left:calc(1210*var(--u));top:calc(13*var(--u));font-size:max(12px,calc(15*var(--u)));line-height:1.2;font-weight:600}
+nav{flex:1;display:flex;flex-direction:column}
+nav a{position:relative;display:block;background:var(--f);color:var(--t);transition:background-color 160ms ease,color 160ms ease}
+.s{--f:var(--staff);--t:var(--staff-on);flex:143}
+.i{--f:var(--instructor);--t:var(--instructor-on);flex:157}
+.r{--f:var(--reception);--t:var(--reception-on);flex:199}
+.p{--f:var(--parent);--t:var(--parent-on);flex:277}
+.s .big{--s:121.5;--w:108%;--x:3;--y:2.3;word-spacing:.1em}
+.i .big{--s:175.7;--w:96.2%;--x:9;--y:-37.9}
+.r .big{--s:180.4;--w:99.6%;--x:6;--y:0}
+.p .big{--s:329.4;--w:100.3%;--x:12;--y:-72.7}
+.to{position:absolute;left:calc(1210*var(--u));bottom:calc(20*var(--u));width:calc(200*var(--u));font-size:calc(27*var(--u));line-height:1.08;font-weight:700;letter-spacing:-.015em}
+.to svg{width:calc(56*var(--u));height:calc(56*var(--u));margin:0 0 calc(12*var(--u));transition:transform 200ms cubic-bezier(.23,1,.32,1)}
+/* The field and its lettering trade places: the whole row answers, not a small detail. */
+@media(hover:hover) and (pointer:fine){nav a:hover{background:var(--t);color:var(--f)} nav a:hover svg{transform:translateX(calc(12*var(--u)))}}
+nav a:active .to svg{transform:translateX(calc(18*var(--u)))}
+nav a:focus-visible{outline:calc(6*var(--u)) solid var(--t);outline-offset:calc(-10*var(--u));z-index:1}
+@media(prefers-reduced-motion:reduce){.to svg{transition:none}nav a:hover svg,nav a:active .to svg{transform:none}}
+</style></head><body>
+<header><h1 class="big" id="t1">Qyteza e Fëmijëve</h1><p class="big" id="t2">Korçë</p><p class="demo">Të dhëna demo</p></header>
+<nav aria-label="Qyteza e Fëmijëve">
+<a class="s" href="staff.html"><span class="big">Stafi i Qytezës</span><span class="to"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="8"><path d="M0 23h40M22 4l19 19-19 19"/></svg>Aplikimet</span></a>
+<a class="i" href="#"><span class="big">Instruktori</span><span class="to"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="8"><path d="M0 23h40M22 4l19 19-19 19"/></svg>Prezenca</span></a>
+<a class="r" href="#"><span class="big">Recepsioni</span><span class="to"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="8"><path d="M0 23h40M22 4l19 19-19 19"/></svg>Kalendari i ambienteve</span></a>
+<a class="p" href="parent.html"><span class="big">Prindi</span><span class="to"><svg viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="8"><path d="M0 23h40M22 4l19 19-19 19"/></svg>Fëmijët e mi</span></a>
+</nav>
+</body></html>

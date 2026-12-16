@@ -1,0 +1,16 @@
+"""T2 on a phone, two moments one under the other: the list with the chosen filters, and the sheet of the filters open."""
+from common import *
+def row(a):
+    return f'<li style="display:grid;grid-template-columns:44px 1fr;gap:0 14px;align-items:center">{small(course(a["group"]),44)}<div><div class="l"><span class="n">{a["name"]}<span class="age">{AGE[a["name"]]} vjeç</span></span><span class="sub">{moment(a["at"])}</span></div><div class="l c"><span class="sub">{a["group"].replace(" vjeç",N+"vjeç")}</span>{status(a["status"])}</div><div class="l sub"><span>{a["parent"]}</span><span>{a["id"]}</span></div></div></li>'
+mt='<div class="mt"><button role="tab">Pagesat <span>4</span></button><button role="tab">Për konfirmim <span>1</span></button><button role="tab" aria-selected="true">Të gjitha <span>23</span></button></div>'
+def screen(): return f'{mbar()}<div class="m"><h1>Aplikimet</h1><p class="when2">{TIME}</p><div class="tabs mtabs">{mt}</div>{mtools("Numri, fëmija, prindi ose grupi","Dorëzuar më","down",2)}{chips(NAMES)}<p class="count"><b>{len(FOUND)}</b> nga {len(APPS)} aplikime</p><ul class="cards">{"".join(map(row,FOUND))}</ul></div>'
+def line(t): return f'<button class="sec"><b>{t}</b><span class="sub">Të gjitha</span>{icon("chevron-down",18)}</button>'
+sheet=f'<div class="dim"></div><section class="sheet2" role="dialog" aria-label="Filtrat"><header><h2>Filtrat</h2><span class="ib">{icon("x",20)}</span></header><button class="sec" aria-expanded="true"><b>Gjendja</b><span class="sub">2 të zgjedhura</span>{icon("chevron-up",18)}</button>{options(CHOSEN)}{line("Aktiviteti")}{line("Periudha")}<footer><button class="solid">Shfaq {len(FOUND)} aplikime</button><button class="clear">Pastro filtrat</button></footer></section>'
+A,GAP,B=1210,28,844
+phone("T2-390","Aplikimet",f""".mtabs{{margin:14px -16px 0;padding:0;overflow:hidden;justify-content:flex-end}}.mt{{display:flex;gap:28px;height:44px;padding-right:16px;flex:none}}
+.s{{position:absolute;left:0;width:390px;overflow:hidden;background:var(--background)}}.s1{{top:0;height:{A}px}}.gap{{position:absolute;top:{A}px;height:{GAP}px;width:390px;background:var(--text)}}.s2{{top:{A+GAP}px;height:{B}px}}
+.dim{{position:absolute;inset:0;background:oklch(.3053 .0364 212.78/.45)}}.sheet2{{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:20px 20px 0 0;padding:6px 8px 12px}}
+.sheet2 header{{display:flex;align-items:center;justify-content:space-between;height:48px;padding-left:10px;color:var(--main)}}.sheet2 h2{{font-size:20px;color:var(--main);font-weight:700}}
+.sec{{display:flex;align-items:center;gap:8px;width:100%;height:46px;padding:0 12px 0 10px;font-size:16px}}.sec .sub{{margin-left:auto}}.sec .i{{color:var(--main)}}.sheet2 .opts button{{height:44px}}
+.sheet2 footer{{display:flex;align-items:center;gap:8px;padding:8px 8px 0;margin-top:2px;border-top:1px solid var(--border)}}.solid{{flex:1;height:46px;border-radius:12px;background:var(--main);color:#fff;font-size:16px;font-weight:600;text-align:center}}.sheet2 .clear{{height:46px;padding:0 12px;font-size:16px}}
+""",f'<div class="s s1">{screen()}</div><div class="gap"></div><div class="s s2" >{screen()}{sheet}</div>',A+GAP+B)

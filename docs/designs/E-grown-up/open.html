@@ -1,0 +1,66 @@
+<!doctype html><html lang="sq"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Qyteza e Fëmijëve, Korçë</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=block">
+<style>
+:root{
+ --paper:#fdfbf6;--sheet:#fff;--ink:#17343a;--ink-2:#4b6367;--line:#e3e4da;--line-2:#82938f;
+ --main:#0e5e66;--main-2:#0a4a51;--tint:#e6f0ec;--on-main:#fff;--on-main-2:#c6dfdc;
+ --pik:#cf5f47;--pik-g:#fbe6dd; --mat:#3d69b8;--mat-g:#e2ebf8; --kit:#7c3f66;--kit-g:#f3e4ec; --fut:#347a58;--fut-g:#e3efd8;
+ --sun:#f4cd74;--sun-g:#fdf1d0;
+ --r:6px;--ease-out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;margin:0}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font-family:"Hanken Grotesk",sans-serif;color:var(--ink);background:var(--paper);font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+::selection{background:var(--sun);color:var(--ink)}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.i{flex:none;display:block}
+h1,h2,h3{font-weight:600;line-height:1.15;letter-spacing:-.012em;text-wrap:balance}
+.mark{flex:none;display:grid;place-items:center;border-radius:var(--r);background:var(--c);color:#fff}.mark svg{display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border-radius:var(--r);font-weight:600;font-size:15px;white-space:nowrap;transition:transform 140ms var(--ease-out),background-color 140ms ease}
+.btn:active{transform:scale(.98)}
+.btn.p{background:var(--main);color:var(--on-main)}.btn.s{background:var(--sheet);box-shadow:inset 0 0 0 1px var(--line-2);color:var(--main-2)}.btn.t{color:var(--main-2)}
+.btn.p:hover{background:var(--main-2)}.btn.s:hover{background:var(--tint)}.btn.t:hover{text-decoration:underline;text-underline-offset:4px}
+.demo{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:4px;font-size:14px;font-weight:600;background:var(--sun);color:var(--ink);letter-spacing:0}
+/* shell */
+.app{display:grid;grid-template-columns:248px 1fr;height:100vh;min-height:760px;overflow:hidden}
+aside{position:relative;background:var(--main);color:var(--on-main);display:flex;flex-direction:column;padding:0 12px;overflow:hidden}
+.brand{padding:28px 12px 26px}.brand b{display:block;font-size:21px;line-height:1.15;letter-spacing:-.015em;font-weight:600}.brand span{display:block;margin-top:3px;color:var(--on-main-2)}
+aside nav{display:grid;gap:2px;position:relative}aside nav a{display:flex;align-items:center;gap:12px;padding:0 12px;height:54px;border-radius:var(--r);transition:background-color 120ms ease}
+aside nav span{font-size:14px;line-height:1.3;color:var(--on-main-2)}aside nav b{display:block;font-size:15px;font-weight:600;color:var(--on-main)}
+aside nav a:hover{background:var(--main-2)}aside nav a[aria-current]{background:var(--paper)}aside nav a[aria-current] b{color:var(--main-2)}aside nav a[aria-current] .i{color:var(--main)}aside nav a[aria-current] span{color:var(--ink-2)}
+aside :focus-visible{outline-color:var(--sun)}
+.floor{position:absolute;left:0;bottom:64px;width:248px;height:300px;fill:none;stroke-width:1.25}.floor path{vector-effect:non-scaling-stroke}
+.user{position:relative;margin:auto -12px 0;display:flex;align-items:center;gap:12px;padding:0 24px;height:64px;font-weight:500;background:var(--main-2)}.user span{width:32px;height:32px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:700}
+main{padding:26px 32px 0;display:flex;flex-direction:column;min-width:0;height:100vh;overflow:hidden}
+header{display:flex;justify-content:space-between;align-items:center}h1{font-size:36px;color:var(--main);letter-spacing:-.022em;line-height:1.1}
+.tools{display:flex;align-items:center;gap:16px}.tools time{color:var(--ink-2)}
+.status{display:inline-flex;align-items:center;gap:6px;font-weight:500;color:var(--ink)}.status .i{color:var(--main)}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation:none!important}}
+
+:root{--floor:#f9efd8}
+.o{position:relative;display:block;padding:0}
+.scene{position:absolute;left:0;top:0;width:1440px;height:736px}.l{fill:none;stroke-width:2.3}.l path{vector-effect:non-scaling-stroke}
+.t{position:absolute;left:72px;top:232px}
+.t h1{font-size:104px;line-height:.98;letter-spacing:-.035em}
+.t p{display:flex;align-items:center;gap:16px;font-size:26px;font-weight:500;line-height:1;margin-top:28px}
+.o nav{position:absolute;left:0;right:0;bottom:0;height:164px;background:var(--main);color:var(--on-main);display:grid;grid-template-columns:repeat(4,1fr);padding:0 48px}
+.o nav a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 24px;transition:background-color 140ms ease}
+.o nav a+a{box-shadow:inset 1px 0 0 #ffffff2e}
+.o nav span{font-size:17px;line-height:1.3;color:var(--on-main-2)}
+.o nav b{display:block;font-size:26px;font-weight:600;letter-spacing:-.015em;line-height:1.1;margin-bottom:8px;color:var(--on-main)}
+.o nav .i{color:var(--sun);transition:transform 200ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.o nav a:hover{background:var(--main-2)}.o nav a:hover .i{transform:translateX(4px)}}
+.o nav a:focus-visible{outline-color:var(--sun);outline-offset:-4px}
+</style></head><body><main class="o"><svg class="scene" viewBox="0 0 1440 736" aria-hidden="true"><g transform="translate(688 368) scale(46)">
+<path d="M0 -10H20V10H0Z" fill="var(--floor)"/>
+<path d="M14 -6.6H11.01A6.75 6.75 0 0 0 11.01 6.6H14Z" fill="var(--sun)"/>
+<path d="M20 -7.5A6 6 0 0 0 14 -1.5V1.5A6 6 0 0 0 20 7.5Z" fill="var(--fut)"/>
+<path d="M0 -1.8A1.8 1.8 0 0 1 0 1.8Z" fill="var(--main)"/>
+<g class="l"><path d="M20 -10.5A9 9 0 0 0 11 -1.5V1.5A9 9 0 0 0 20 10.5" stroke="var(--fut)" stroke-dasharray="13.8 13.8"/><path d="M-3 0a3 3 0 1 1 6 0a3 3 0 1 1 -6 0Z" stroke="var(--fut)"/>
+<path d="M0 -4.5H9V4.5H0M3 -4.5V4.5" stroke="var(--mat)"/>
+<path d="M0 -7.5H14V7.5H0M0 -10V10M-1.8 0a1.8 1.8 0 1 1 3.6 0a1.8 1.8 0 1 1 -3.6 0ZM14 -6.6H11.01A6.75 6.75 0 0 0 11.01 6.6H14" stroke="var(--main)"/>
+<path d="M14 -2.45H8.2V2.45H14ZM8.2 -1.8A1.8 1.8 0 0 0 8.2 1.8Z" fill="var(--pik)"/>
+<path d="M14 -2.45H8.2V2.45H14M8.2 -1.8A1.8 1.8 0 0 0 8.2 1.8M8.2 -2.45V2.45M12.8 -.9V.9M11.175 0A1.25 1.25 0 0 1 12.425 -1.25H12.8M11.175 0A1.25 1.25 0 0 0 12.425 1.25H12.8M12.2 0a0.225 0.225 0 1 1 0.45 0a0.225 0.225 0 1 1 -0.45 0Z" stroke="#fff"/></g>
+</g></svg>
+<div class="t"><h1>Qyteza e<br>Fëmijëve</h1><p>Korçë<span class="demo">Të dhëna demo</span></p></div>
+<nav aria-label="Hyrjet"><a href="#"><span><b>Stafi i Qytezës</b>Aplikimet</span><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="#"><span><b>Instruktori</b>Prezenca</span><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="#"><span><b>Recepsioni</b>Kalendari i ambienteve</span><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a><a href="#"><span><b>Prindi</b>Fëmijët e mi</span><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></nav></main></body></html>

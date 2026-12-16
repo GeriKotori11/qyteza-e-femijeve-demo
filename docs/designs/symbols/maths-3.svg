@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 136" style="--course:oklch(0.5921 0.1392 262.31);--course-ground:oklch(0.9301 0.0265 257.03);background:var(--course-ground)">
+<desc>On hover: set-square: translateX(-5px); tick-1: scaleY(1.2), delay 0ms from 50px 100px; tick-2: scaleY(1.2), delay 25ms from 50px 100px; tick-3: scaleY(1.2), delay 50ms from 50px 100px; tick-4: scaleY(1.2), delay 75ms from 50px 100px; tick-5: scaleY(1.2), delay 100ms from 50px 100px; tick-6: scaleY(1.2), delay 125ms from 50px 100px; tick-7: scaleY(1.2), delay 150ms from 50px 100px; side-tick-1: scaleX(1.2), delay 0ms from 100px 50px; side-tick-2: scaleX(1.2), delay 25ms from 100px 50px; side-tick-3: scaleX(1.2), delay 50ms from 100px 50px; side-tick-4: scaleX(1.2), delay 75ms from 100px 50px; side-tick-5: scaleX(1.2), delay 100ms from 100px 50px; side-tick-6: scaleX(1.2), delay 125ms from 100px 50px; side-tick-7: scaleX(1.2), delay 150ms from 100px 50px</desc>
+<g id="figure" transform="translate(0 36)">
+
+<g id="set-square"><g><path fill-rule="evenodd" d="M8.07 100.00A5 5 0 0 1 4.54 91.46L91.46 4.54A5 5 0 0 1 100.00 8.07L100.00 96.00A4 4 0 0 1 96.00 100.00ZM49 66a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z" fill="var(--course)"/><clipPath id="sq-1"><path d="M8.07 100.00A5 5 0 0 1 4.54 91.46L91.46 4.54A5 5 0 0 1 100.00 8.07L100.00 96.00A4 4 0 0 1 96.00 100.00Z"/></clipPath><g clip-path="url(#sq-1)">
+<g id="tick-1"><path d="M79.7 101V90.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-2"><path d="M70.3 101V94.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-3"><path d="M60.9 101V90.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-4"><path d="M51.5 101V94.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-5"><path d="M42.1 101V90.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-6"><path d="M32.7 101V94.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="tick-7"><path d="M23.3 101V90.3a1.3 1.3 0 0 1 2.6 0V101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-1"><path d="M101 79.7H90.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-2"><path d="M101 70.3H94.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-3"><path d="M101 60.9H90.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-4"><path d="M101 51.5H94.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-5"><path d="M101 42.1H90.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-6"><path d="M101 32.7H94.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g>
+<g id="side-tick-7"><path d="M101 23.3H90.3a1.3 1.3 0 0 0 0 2.6H101Z" fill="var(--course-ground)"/></g></g></g></g>
+</g>
+</svg>

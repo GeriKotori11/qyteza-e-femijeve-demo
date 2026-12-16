@@ -1,0 +1,138 @@
+/* Paneli: each chart draws itself once. `use-enter.ts` sets `data-enter` on the card: "wait" until it comes into view, then
+   "play", then "done". While it waits the movements are there but stand still at their first frame, so the finished chart
+   never flashes. In "done" nothing is left of them, no clip and no mask. No chart takes more than 900ms: `min()` keeps the
+   last parts inside that also when there are more of them. */
+
+@property --opened {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 360deg;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  :is([data-enter="wait"], [data-enter="play"]) {
+    /* Waiting row */
+    & .sign {
+      animation: land-sign 240ms var(--ease-settle) min(var(--order) * 30ms, 660ms) backwards;
+    }
+
+    /* Groups: the houses fill from the floor up, and who waits comes after the house is full. */
+    & .place {
+      animation: land-place 300ms var(--ease-settle) min(var(--house) * 40ms + var(--order) * 20ms, 600ms) backwards;
+    }
+    & .family {
+      animation: step-in 200ms var(--ease-out)
+        min(var(--house) * 40ms + var(--taken) * 20ms + 280ms + var(--order) * 40ms, 700ms) backwards;
+    }
+
+    /* Rings */
+    & .ring {
+      mask: conic-gradient(#000 var(--opened), transparent 0);
+      animation: open 700ms var(--ease-in-out) backwards;
+    }
+
+    /* Columns. The clip is on the body alone: the number over it and the focus ring stand outside. */
+    & .column {
+      animation: grow-up 450ms var(--ease-out) min(var(--order) * 35ms, 290ms) backwards;
+    }
+    & .bar {
+      animation: grow-right 450ms var(--ease-out) min(var(--order) * 35ms, 290ms) backwards;
+    }
+    & .total {
+      animation: appear 160ms var(--ease-out) min(var(--order) * 35ms + 450ms, 740ms) backwards;
+    }
+
+    /* Busy hours */
+    & .cell {
+      animation: land-cell 220ms var(--ease-out) min(var(--order) * 14ms, 680ms) backwards;
+    }
+  }
+
+  /* The same width of the card at which its lying bars stand up. */
+  @container (width >= 25rem) {
+    :is([data-enter="wait"], [data-enter="play"]) .bar {
+      animation-name: grow-up-bar;
+    }
+  }
+
+  [data-enter="wait"] :is(.sign, .place, .family, .ring, .column, .bar, .total, .cell) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes land-sign {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+}
+@keyframes land-place {
+  from {
+    opacity: 0;
+    scale: 0.5;
+  }
+}
+@keyframes land-cell {
+  from {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+@keyframes step-in {
+  from {
+    opacity: 0;
+    translate: -4px 0;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes open {
+  from {
+    --opened: 0deg;
+  }
+}
+/* The box of a part of a drawing has to be named, with its line, or the outline of the last week would be cut. */
+@keyframes grow-up {
+  from {
+    clip-path: inset(100% 0 0 0 round 5px 5px 0 0) stroke-box;
+  }
+  to {
+    clip-path: inset(0 round 5px 5px 0 0) stroke-box;
+  }
+}
+@keyframes grow-up-bar {
+  from {
+    clip-path: inset(100% 0 0 0 round 0.6875rem 0.6875rem 0 0);
+  }
+  to {
+    clip-path: inset(0 round 0.6875rem 0.6875rem 0 0);
+  }
+}
+@keyframes grow-right {
+  from {
+    clip-path: inset(0 100% 0 0 round 0 0.6875rem 0.6875rem 0);
+  }
+  to {
+    clip-path: inset(0 round 0 0.6875rem 0.6875rem 0);
+  }
+}
+
+/* A slice steps out of its ring. What answers the pointer is a still path over it, so it never trembles at the edge. */
+@media (prefers-reduced-motion: no-preference) {
+  .slice {
+    transition: translate 150ms var(--ease-out);
+  }
+  [data-mark]:focus-visible .slice {
+    translate: var(--out);
+    transition-duration: 180ms;
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-mark]:hover .slice {
+    translate: var(--out);
+    transition-duration: 180ms;
+  }
+}
